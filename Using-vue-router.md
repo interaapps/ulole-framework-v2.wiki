@@ -72,7 +72,14 @@ export default {
     </div>
 </template>
 ```
-
+### app/routes.php
+```php
+<?php
+/*...*/
+$router->get("(.*)", "homepage.php");
+$router->setPageNotFound("homepage.php");
+/*...*/
+```
 Done!
 ```
 npm run build
