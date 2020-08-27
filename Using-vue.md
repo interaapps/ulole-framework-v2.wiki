@@ -9,11 +9,11 @@ In this small tutorial we'll show you how you can use Vue in ulole.
     "vue-template-compiler": "^2.6.12"
 }
 ```
-```
+```bash
 npm install
 ```
 ### webpack.js
-```
+```js
 const { VueLoaderPlugin } = require('vue-loader')
 ...
 
@@ -77,7 +77,7 @@ const app = new Vue({
 </script>
 ```
 ### resources/views/homepage.php
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
