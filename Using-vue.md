@@ -116,3 +116,8 @@ const app = new Vue({
 </body>
 </html>
 ```
+
+## Building it
+```bash
+npm run build
+```
